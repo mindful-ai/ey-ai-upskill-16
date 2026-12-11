@@ -4,7 +4,8 @@
 # Read API keys
 
 
-# Initialize Groq client
+# Initialize OpenAI client
+
 
 
 # Select model
@@ -16,10 +17,9 @@ def chat():
     # Welcome message
 
     
-    # Conversation history (list)
+    # Initialize Conversation History (list)
 
-
-    # Inifinite loop
+    # Infinite loop
     while True:
     
         # User input
@@ -27,9 +27,8 @@ def chat():
 
         # Check for the exit condition (exit, quit, end)
 
-
         # Add user input to conversation history
-)
+
 
         # Build a prompt using conversation history
         try:
@@ -38,7 +37,6 @@ def chat():
 
 
             # extract the output text
-
 
 
             # print the output text
@@ -50,6 +48,7 @@ def chat():
         except Exception as e:
 
             # Add an exception message
+
 
 
 # run the chatbot
