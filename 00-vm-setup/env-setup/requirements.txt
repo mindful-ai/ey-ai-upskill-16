@@ -17,9 +17,14 @@ transformers
 sentence-transformers
 langchain
 langchain-openai
+langchain-groq
+langchain-ollama
+langchain-openrouter
 langchain-community
 langgraph
 langsmith
+langflow[bundles]==1.11.6
+
 
 nltk==3.9.2
 crewai
